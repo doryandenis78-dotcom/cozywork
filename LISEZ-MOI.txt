@@ -1,0 +1,19 @@
+COZYWORK — version prête pour GitHub Pages
+
+CONTENU
+- index.html : page d'accueil
+- concept.html, formules.html, boutique.html, fonctionnement.html, faq.html, commande.html : pages du site
+- cozywork.css : feuille de style commune
+
+PUBLICATION SUR GITHUB PAGES
+1. Ouvrir le dépôt GitHub du site.
+2. Aller dans Add file > Upload files.
+3. Décompresser cette archive sur votre ordinateur.
+4. Glisser-déposer TOUS les fichiers qui sont directement dans le dossier (pas le dossier parent lui-même) à la racine du dépôt.
+5. Valider avec Commit changes.
+6. Dans Settings > Pages, choisir Deploy from a branch, puis la branche main et le dossier /(root), puis Save.
+
+IMPORTANT
+- Le fichier index.html doit être à la racine du dépôt, au même niveau que cozywork.css.
+- Les images du site utilisent des URL externes (Unsplash/Pexels) et nécessitent une connexion Internet.
+- Le formulaire de devis prépare un e-mail via le logiciel de messagerie du visiteur ; il ne transmet pas les demandes à un serveur.
