@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Produit | COZYWORK</title>
+  <link rel="stylesheet" href="cozywork.css">
+</head>
+<body>
+<div class="topline">DES BOX QUI FONT DU BIEN AUX ÉQUIPES — ET À LA PLANÈTE</div>
+<header><div class="header-inner"><a class="brand" href="index.html"><span class="brand-icon">c</span>COZYWORK</a><button class="menu-button" aria-controls="main-nav" aria-expanded="false">☰</button><nav id="main-nav"><a href="concept.html">Le concept</a><a href="formules.html">Nos formules</a><a class="active" href="boutique.html">La boutique</a><a href="entreprise.html">L'entreprise</a><a href="fonctionnement.html">Comment ça marche</a><a href="faq.html">FAQ</a></nav><div class="header-actions"><a class="button" href="commande.html">Composer ma box ↗</a><a class="header-cart" href="commande.html" aria-label="Voir le panier">🛒 <span id="count">0</span></a></div></div></header>
+<main>
+  <section class="wrap product-detail">
+    <a class="back-link" href="boutique.html">← Retour à la boutique</a>
+    <div class="detail-grid">
+      <div class="detail-image"><img id="detail-image" src="" alt=""></div>
+      <div class="detail-copy">
+        <div id="detail-category" class="eyebrow"></div>
+        <h1 id="detail-name"></h1>
+        <p id="detail-description" class="detail-lead"></p>
+        <div id="detail-price" class="detail-price"></div>
+        <button id="detail-add" class="button orange" type="button">Ajouter à ma sélection</button>
+      </div>
+    </div>
+    <aside class="delivery-zone">
+      <span class="delivery-icon" aria-hidden="true">📍</span>
+      <div>
+        <strong>Zone de livraison</strong>
+        <p>Lille · Douai · Cambrai · Valenciennes · Arras · Maubeuge</p>
+      </div>
+    </aside>
+    <div class="detail-sections">
+      <article><h2>Contenu de l'expérience</h2><ul id="detail-includes" class="detail-list"></ul></article>
+      <article><h2>Idéal pour</h2><p id="detail-for"></p></article>
+      <article><h2>À savoir</h2><p id="detail-info"></p></article>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><div class="footer-grid"><div><a class="brand" href="index.html"><span class="brand-icon">c</span>COZYWORK</a></div><div><h4>Découvrir</h4><a href="concept.html">Le concept</a><a href="formules.html">Nos formules</a></div><div><h4>Informations</h4><a href="commande.html">Demander un devis</a><a href="faq.html">FAQ</a></div></div><div class="copyright">© 2026 COZYWORK</div></div></footer>
+<script>
+const products={
+  "pause-gourmande":{"name":"Pause Gourmande du Terroir","category":"Essentiel · produits locaux","price":"28 € HT / box","priceCents":2800,"image":"https://images.pexels.com/photos/31107355/pexels-photo-31107355.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop","alt":"Pause gourmande locale","description":"Une pause chaleureuse qui met les saveurs locales à l'honneur tout en favorisant les échanges informels.","includes":["Biscuits artisanaux régionaux","Miel ou confiture locale au choix","Jus ou infusion artisanale","Jeu de questions-réponses pour démarrer la conversation","Packaging recyclable et carte personnalisable"],"for":"Un accueil de nouveaux collaborateurs, une pause collective, une animation RH ou une attention envoyée à distance.","info":"Les références peuvent varier selon la saison et les disponibilités des producteurs. Des options adaptées aux régimes alimentaires peuvent être proposées sur demande."},
+  "apero-douceurs":{"name":"Apéro & Douceurs d'Équipe","category":"Essentiel · produits locaux","price":"32 € HT / box","priceCents":3200,"image":"https://images.pexels.com/photos/6588374/pexels-photo-6588374.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop","alt":"Apéritif à partager","description":"Une sélection salée et sucrée pensée pour transformer un moment convivial en vrai temps de partage d'équipe.","includes":["Biscuits apéritifs salés","Chocolats ou douceurs locales","Tartinables régionaux","Défi collectif ludique","Carte d'équipe personnalisée"],"for":"Un afterwork interne, une fin de projet, un séminaire ou une célébration mensuelle.","info":"Le contenu est ajustable selon les habitudes de consommation de l'équipe. Les allergènes sont indiqués sur chaque produit."},
+  "karting":{"name":"Session Karting & Jeux d'Équipe","category":"Confort · sortie & cohésion","price":"45 € HT / box","priceCents":4500,"image":"https://images.pexels.com/photos/5640617/pexels-photo-5640617.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop","alt":"Session karting","description":"Une expérience dynamique associant défi ludique, photo souvenir et en-cas, pour fédérer sans laisser personne de côté.","includes":["Organisation de la session","Badges nominés pour les participants","Défi photo collectif","En-cas local","Briefing de sécurité et accompagnement"],"for":"Une journée d'équipe, un challenge interne, un événement interne ou une récompense collective.","info":"La disponibilité dépend du site partenaire. Les conditions d'âge, de santé et d'accessibilité doivent être vérifiées avant réservation."},
+  "speedpark":{"name":"Expérience SpeedPark & Convivialité","category":"Confort · multi-activités","price":"50 € HT / box","priceCents":5000,"image":"https://images.pexels.com/photos/7429511/pexels-photo-7429511.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop","alt":"Sortie bowling","description":"Plusieurs façons de jouer réunies dans une sortie accessible qui permet à chacun de participer à son rythme.","includes":["Atelier de jeu au choix","Temps de partage convivial","Produit local surprise","Guide de participation inclusif","Organisation avec un partenaire sportif"],"for":"Une rencontre intersites, un séminaire, une matinée de cohésion ou une sortie d'équipe mixte.","info":"Bowling, arcade ou jeu d'adresse peuvent être proposés selon le lieu. Le programme est adapté au nombre de participants."},
+  "nature-littoral":{"name":"Évasion Nature & Littoral","category":"Premium · séjour 7 jours","price":"650 € HT / box","priceCents":65000,"image":"https://images.pexels.com/photos/5202448/pexels-photo-5202448.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop","alt":"Séjour littoral","description":"Une parenthèse immersive de sept jours qui associe paysages côtiers, découvertes locales et attention au bien-être.","includes":["Hébergement collectif pour sept jours","Découvertes littorales guidées","Activité nature ou bien-être","Rencontres locales","Petit temps de cohésion organisé"],"for":"Une récompense exceptionnelle, un séminaire résidentiel ou un grand temps fort annuel.","info":"Le tarif est indicatif et dépend du lieu, de la saison, du transport et du nombre de participants. Un devis personnalisé est établi."},
+  "decouverte":{"name":"Découverte & Dépaysement","category":"Premium · séjour 7 jours","price":"890 € HT / box","priceCents":89000,"image":"https://images.pexels.com/photos/5210582/pexels-photo-5210582.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop","alt":"Séjour culturel","description":"Une escapade culturelle ou naturelle conçue pour changer d'environnement, découvrir de nouvelles influences et créer des souvenirs communs.","includes":["Hébergement pour sept jours","Deux sorties locales","Animation culturelle ou nature","Souvenir à partager","Organisation sur mesure"],"for":"Un lancement stratégique, une réussite collective majeure ou un séminaire premium.","info":"Itinéraire, hébergement et activités sont personnalisés. Le prix varie selon la destination, la période et la taille du groupe."}
+};
+const slug=new URLSearchParams(location.search).get('produit');
+const p=products[slug]||products["pause-gourmande"];
+document.title=p.name+" | COZYWORK";
+document.querySelector('#detail-image').src=p.image;document.querySelector('#detail-image').alt=p.alt;
+document.querySelector('#detail-category').textContent=p.category;document.querySelector('#detail-name').textContent=p.name;
+document.querySelector('#detail-description').textContent=p.description;document.querySelector('#detail-price').textContent=p.price;
+document.querySelector('#detail-for').textContent=p.for;document.querySelector('#detail-info').textContent=p.info;
+document.querySelector('#detail-includes').innerHTML=p.includes.map(x=>'<li>'+x+'</li>').join('');
+const b=document.querySelector('.menu-button'),n=document.querySelector('nav');b.onclick=()=>{n.classList.toggle('open');b.setAttribute('aria-expanded',n.classList.contains('open'))};
+let basket=JSON.parse(sessionStorage.getItem('cozyBasket')||'[]');function save(){sessionStorage.setItem('cozyBasket',JSON.stringify(basket));document.querySelector('#count').textContent=basket.reduce((s,i)=>s+i.quantity,0)}document.querySelector('#detail-add').onclick=()=>{const x=basket.find(i=>i.name===p.name);x?x.quantity++:basket.push({name:p.name,price:p.priceCents,quantity:1});save()};save();
+</script>
+</body>
+</html>

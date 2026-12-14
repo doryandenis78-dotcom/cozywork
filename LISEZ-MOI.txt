@@ -1,0 +1,11 @@
+COZYWORK — Publication GitHub Pages
+
+Contenu : toutes les pages HTML fournies, la feuille de style cozywork.css et la page d’accueil renommée index.html.
+
+Publication :
+1. Décompresser cette archive.
+2. Envoyer directement tous les fichiers contenus dans ce dossier à la racine du dépôt GitHub (pas le dossier parent).
+3. Dans Settings > Pages, choisir Deploy from a branch, branche main et dossier /(root).
+4. Enregistrer et attendre la fin du déploiement.
+
+Les images du site utilisent des URL externes (Pexels/Unsplash) et nécessitent une connexion Internet. Le formulaire de devis ouvre le logiciel de messagerie du visiteur ; aucun paiement ni stockage serveur n’est configuré dans cette maquette.
